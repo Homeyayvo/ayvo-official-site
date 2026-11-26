@@ -56,3 +56,6 @@
 @media(max-width:760px){.launch-banner{padding:13px 20px}.launch-banner-inner{gap:10px 18px;flex-wrap:wrap;justify-content:space-between}.launch-banner-label{flex-basis:100%;border:0;padding:0;font-size:9px}.launch-banner p{display:block}.launch-banner strong{display:block;font-size:15px}.launch-banner p>span{display:block;font-size:11px;margin-top:3px}.launch-banner a{padding:10px 15px;gap:14px;font-size:11px}}
 
 .legal-links{display:flex;flex-wrap:wrap;gap:16px 24px;padding:22px 0;font-size:11px;color:var(--muted)}.legal-links a:hover{color:var(--ink)}
+
+/* Clear trial terms beside the offer, on every screen size. */
+.launch-banner .trial-terms{display:block;max-width:1240px;margin:10px auto 0;text-align:center;font-size:0.875rem;line-height:1.5;color:#44371f}
