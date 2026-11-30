@@ -6,22 +6,17 @@ const views={
   studio:{image:'ayvo-studio-demo-20261130.jpg',title:'Ta prod, prête<br>pour YouTube.',description:'Ta cover, ton morceau, et tu génères ta vidéo. Tu la télécharges pour la publier sur YouTube, sans passer par un logiciel de montage.',points:['Vidéo 1080p avec ta cover et ton audio','Flou, grain et coins arrondis au choix','Tes posts YouTube préparés ce mois-ci'],alt:'Studio AYVO avec aperçu de la vidéo, réglages et compteur mensuel de posts YouTube préparés'},
 };
 const $=selector=>document.querySelector(selector);
-// Illustrative before scenes; replace these with supplied screenshots when available.
-const beforeFiles={
- home:['projet_07.flp','nouvelle idée.flp','prods à trier','mix_final.wav','projet_07_v2.flp','exports','idée piano.flp','test_03.flp','ancienne version','mix_final_2.wav','à finir','cover.png'],
- projects:['Projets 2024','Projets 2025','Nouveau dossier','À terminer','À terminer 2','anciens projets','Tests','Exports'],
- project:['ma_prod.flp','ma_prod_v2.flp','ma_prod_final.flp','export.wav','export_final_2.wav','loop.mp3','cover.png','notes.txt'],
- library:['prod_01.wav','prod_02.mp3','prod_02_final.wav','prod_03.wav','prod_04.mp3','prod_04_v2.wav']
+const beforeScreens={
+ projects:{image:'before-projects-20261130.png',alt:'Avant AYVO : les dossiers de projets dans le Finder'},
+ library:{image:'before-library-20261130.png',alt:'Avant AYVO : fichiers audio dans le Finder et envoi par mail'},
+ studio:{image:'before-studio-20261130.png',alt:'Avant AYVO : montage de la cover et du morceau dans Premiere Pro'}
 };
-const filesMarkup=names=>names.map(name=>`<div class="before-file"><i class="${name.includes('.')?'file-icon':'folder-icon'}"></i><span>${name}</span></div>`).join('');
-const windowBar=title=>`<header class="before-windowbar"><i></i><i></i><i></i><strong>${title}</strong></header>`;
 function setBeforeScene(view){
- const scene=$('.comparison-before');
- let content;
- if(view==='home')content=`<div class="before-desktop"><div class="before-menubar">Finder <span>Fichier　Édition　Présentation</span></div><div class="desktop-files">${filesMarkup(beforeFiles.home)}</div><div class="desktop-dock">▣　▤　♫　▧　▣　▤</div></div>`;
- else if(view==='studio')content=`<div class="before-editor">${windowBar('Montage vidéo')}<div class="editor-workspace"><aside><b>Médias du projet</b><div class="editor-media">▧<small>cover.png</small></div><div class="editor-media">♫<small>prod_final.wav</small></div></aside><div class="editor-monitor"><div class="editor-cover">COVER</div></div><aside><b>Effets</b><p>Flou</p><p>Grain</p><p>Réglages de l’image</p><p>Paramètres d’export</p></aside></div><div class="editor-timeline"><div>00:00　　00:30　　01:00　　01:30　　02:00</div><p>V1 <span>cover.png</span></p><p>A1 <span>prod_final.wav　∿∿∿∿∿∿∿∿∿∿∿</span></p></div></div>`;
- else content=`<div class="before-finder">${windowBar(view==='project'?'Ma prod':view==='library'?'Exports audio':'Mes projets')}<div class="finder-body"><aside>Favoris<br><br>Bureau<br>Documents<br>Téléchargements<br>Musique</aside><div class="finder-files">${filesMarkup(beforeFiles[view])}</div></div>${view==='library'?`<div class="before-mail">${windowBar('Nouveau message')}<p>À : moi-même</p><p>Objet : Prods à écouter</p><div>♫ prod_final.wav<br><small>Pièce jointe</small></div></div>`:''}</div>`;
- scene.innerHTML=content+'<span class="before-illustration">Illustration</span>';
+ const scene=$('.comparison-before'),before=beforeScreens[view];
+ $('.comparison').classList.toggle('has-before',Boolean(before));
+ for(const selector of ['.comparison-before','.before-label','.after-label','.comparison-handle','.comparison-help'])$(selector).hidden=!before;
+ scene.replaceChildren();
+ if(before){const image=document.createElement('img');image.src='assets/'+before.image;image.alt=before.alt;image.className='before-screenshot';scene.append(image);}
 }
 const comparison=$('.comparison');const comparisonHandle=$('.comparison-handle');
 function setComparison(value){const amount=Math.max(0,Math.min(100,Math.round(value)));comparison.style.setProperty('--before',amount+'%');comparisonHandle.setAttribute('aria-valuenow',amount);comparisonHandle.setAttribute('aria-valuetext',`${amount} % avant, ${100-amount} % avec AYVO`);}
