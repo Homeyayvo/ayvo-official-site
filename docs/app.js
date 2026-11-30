@@ -5,12 +5,6 @@ const views={
   library:{image:'ayvo-library-demo-20261130.jpg',title:'Celle-là est finie.<br>On la réécoute ?',description:'Tes exports et tes previews se retrouvent dans la bibliothèque. Tu peux les écouter sur ton ordinateur ou ton téléphone, et ranger tes morceaux en packs.',points:['Previews et morceaux exportés','Packs et rangement personnalisés','Le nombre de prods ajoutées ce mois-ci'],alt:'Bibliothèque AYVO avec les packs et la liste des morceaux exportés'},
   studio:{image:'ayvo-studio-demo-20261130.jpg',title:'Ta prod, prête<br>pour YouTube.',description:'Ta cover, ton morceau, et tu génères ta vidéo. Tu la télécharges pour la publier sur YouTube, sans passer par un logiciel de montage.',points:['Vidéo 1080p avec ta cover et ton audio','Flou, grain et coins arrondis au choix','Tes posts YouTube préparés ce mois-ci'],alt:'Studio AYVO avec aperçu de la vidéo, réglages et compteur mensuel de posts YouTube préparés'},
 };
-const modes={
-  rush:{image:'rush.png',name:'RUSH',duration:'15 MINUTES · CHACUN SA PROD',title:'15 minutes.<br>On lance le chrono ?',description:'Tu pars de zéro et tu as quinze minutes pour faire une prod. Oui, il va falloir choisir ton kick un peu plus vite.',rule:'À la fin du chrono, place aux exports et à l’écoute.',alt:'La salle Rush : un atelier musical avec des chronos rouges au mur'},
-  relay:{image:'relay.png',name:'RELAIS',duration:'10 MIN + 1 MIN D’ÉCHANGE + 10 MIN',title:'Passe-moi ta loop.<br>Je te passe la mienne.',description:'Tu fais une mélodie, ton binôme aussi. Vous échangez vos loops, puis chacun termine la prod de son côté. On écoute les deux à la fin.',rule:'10 minutes chacun, un échange, puis 10 minutes pour la suite.',alt:'La salle Relais : un studio chaleureux en argile, pensé pour les binômes'},
-  vision:{image:'vision.png',name:'VISION',duration:'25 MINUTES · UNE IMAGE POUR INSPIRATION',title:'Tu vois quoi<br>comme prod, là ?',description:'Tout le monde reçoit la même image. Tu as 25 minutes pour faire une prod qui te fait penser à cette ambiance. Après, on compare vos interprétations.',rule:'Même image, prods différentes.',alt:'La salle Vision : un cinéma musical avec fauteuils rouges et grand écran'},
-  mute:{image:'mute.png',name:'MUTE',duration:'20 MINUTES · COMPOSE SANS ÉCOUTER',title:'Fais une prod.<br>Sans l’entendre.',description:'Tu coupes le master et tu composes pendant vingt minutes sans écouter. Le résultat ? Tu le découvriras avec les autres.',rule:'On ne promet rien pour le mix.',alt:'La salle Mute : un studio en argile avec enceintes scotchées et matériel abîmé'}
-};
 const $=selector=>document.querySelector(selector);
 function wireTabs(selector, callback){
  const tabs=[...document.querySelectorAll(selector)];
@@ -27,9 +21,6 @@ wireTabs('[data-view]',(tab,index)=>{
  $('#creative-title').innerHTML=item.title;$('#creative-description').textContent=item.description;$('#creative-number').textContent=`0${index+1} / 0${Object.keys(views).length}`;
  $('#creative-points').replaceChildren(...item.points.map(text=>{const li=document.createElement('li');li.textContent=text;return li}));
  $('#creative-panel').setAttribute('aria-labelledby',tab.id);$('#creative-panel .screenshot-button').dataset.zoom='assets/'+item.image;$('#creative-panel .screenshot-button').setAttribute('aria-label','Agrandir : '+tab.textContent);animateView($('#creative-panel'));
-});
-wireTabs('[data-mode]',tab=>{
- const item=modes[tab.dataset.mode];$('#mode-image').src='assets/'+item.image;$('#mode-image').alt=item.alt;$('#mode-title').innerHTML=item.title;$('#mode-duration').textContent=item.duration;$('#mode-description').textContent=item.description;$('#mode-rule').textContent=item.rule;$('#mode-watermark').textContent=item.name;$('#mode-panel').setAttribute('aria-labelledby',tab.id);animateView($('.mode-copy'));
 });
 const lightbox=$('.lightbox');let lastFocus;
 document.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('click',()=>{lastFocus=button;lightbox.querySelector('img').hidden=false;$('.lightbox-project').hidden=true;lightbox.classList.remove('is-project');lightbox.querySelector('img').src=button.dataset.zoom;lightbox.querySelector('img').alt=button.querySelector('img').alt;lightbox.showModal();document.body.style.overflow='hidden';}));
