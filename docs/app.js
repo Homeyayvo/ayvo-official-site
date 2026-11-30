@@ -43,3 +43,13 @@ if('IntersectionObserver'in window && !matchMedia('(prefers-reduced-motion: redu
  document.querySelectorAll('.section-heading,.workflow article,.exports-copy,.organization-title,.organization-items article,.social-grid article,.progress-grid>article,.style-feature,.platform').forEach(element=>{element.classList.add('reveal');observer.observe(element)});
 }
 // No account access, analytics, forms or uploads in this local preview.
+
+// Account for wrapping text on phones so anchor links stay below both bars.
+const stickyNavigation=document.querySelector('.site-header'),stickyOffer=document.querySelector('.launch-banner');
+function updateStickyOffsets(){
+ document.documentElement.style.setProperty('--site-header-height',`${stickyNavigation.getBoundingClientRect().height}px`);
+ document.documentElement.style.setProperty('--trial-banner-height',`${stickyOffer.getBoundingClientRect().height}px`);
+}
+updateStickyOffsets();
+if('ResizeObserver' in window){const stickyObserver=new ResizeObserver(updateStickyOffsets);stickyObserver.observe(stickyNavigation);stickyObserver.observe(stickyOffer);}
+else window.addEventListener('resize',updateStickyOffsets);
