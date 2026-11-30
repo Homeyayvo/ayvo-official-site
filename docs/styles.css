@@ -67,8 +67,9 @@
 
 .project-scroll,.lightbox-project{container-type:inline-size}.project-demo-sessions{margin:0 4%;padding:3% 0 7%;border-top:1px solid #ffffff0c;color:#f3f3f3;font-family:Inter,Arial,sans-serif;font-size:clamp(9px,1.15cqw,15px)}.project-demo-sessions header{display:flex;align-items:center;justify-content:space-between;margin:0 0 1.8em}.project-demo-sessions h3{margin:0;font-size:1.2em;font-weight:750;letter-spacing:-.02em}.project-demo-sessions header>span{color:#999;font-size:.9em}.project-demo-sessions header strong{color:#f3f3f3;margin-left:.5em;font-size:1.2em}.project-demo-sessions article{display:flex;align-items:center;justify-content:space-between;padding:1.1em 0;border-bottom:1px solid #ffffff0b;gap:1em}.project-demo-sessions article strong,.project-demo-sessions article b{font-weight:750}.project-demo-sessions .session-finished{font-size:.8em;color:#aaa;margin-left:1.4em}.project-demo-sessions p{margin:.45em 0 0;color:#999;font-size:.9em;line-height:1.4}.project-demo-sessions b{font-variant-numeric:tabular-nums;white-space:nowrap}
 
-/* Keep the trial offer visible beneath the navigation while scrolling. */
-:root{--site-header-height:94px;--trial-banner-height:68px}
-html{scroll-padding-top:calc(var(--site-header-height) + var(--trial-banner-height) + 12px)}
-.launch-banner{position:sticky;top:var(--site-header-height);z-index:19}
-@media(max-width:760px){:root{--site-header-height:76px;--trial-banner-height:120px}}
+/* Only the trial offer stays visible; navigation scrolls with the page. */
+:root{--trial-banner-height:68px}
+.site-header{position:relative;top:auto}
+html{scroll-padding-top:calc(var(--trial-banner-height) + 12px)}
+.launch-banner{position:sticky;top:0;z-index:19}
+@media(max-width:760px){:root{--trial-banner-height:120px}}
