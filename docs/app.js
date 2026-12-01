@@ -14,7 +14,7 @@ const beforeScreens={
 function setBeforeScene(view){
  const scene=$('.comparison-before'),before=beforeScreens[view];
  $('.comparison').classList.toggle('has-before',Boolean(before));
- for(const selector of ['.comparison-before','.before-label','.after-label','.comparison-handle','.comparison-help'])$(selector).hidden=!before;
+ for(const selector of ['.comparison-before','.before-label','.after-label','.comparison-handle'])$(selector).hidden=!before;
  scene.replaceChildren();
  if(before){const image=document.createElement('img');image.src='assets/'+before.image;image.alt=before.alt;image.className='before-screenshot';scene.append(image);}
 }
