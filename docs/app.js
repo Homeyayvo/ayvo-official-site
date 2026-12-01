@@ -65,3 +65,17 @@ function updateStickyOffsets(){
 updateStickyOffsets();
 if('ResizeObserver' in window){const stickyObserver=new ResizeObserver(updateStickyOffsets);stickyObserver.observe(stickyOffer);}
 else window.addEventListener('resize',updateStickyOffsets);
+
+const contactDialog=document.querySelector('.contact-dialog');
+let contactTrigger;
+document.querySelectorAll('[data-contact-choice]').forEach(link=>link.addEventListener('click',event=>{
+ if(typeof contactDialog?.showModal!=='function')return;
+ event.preventDefault();contactTrigger=link;contactDialog.showModal();
+}));
+contactDialog.querySelector('.contact-close').addEventListener('click',()=>contactDialog.close());
+contactDialog.addEventListener('click',event=>{
+ if(event.target!==contactDialog)return;
+ const box=contactDialog.getBoundingClientRect();
+ if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)contactDialog.close();
+});
+contactDialog.addEventListener('close',()=>contactTrigger?.focus({preventScroll:true}));
