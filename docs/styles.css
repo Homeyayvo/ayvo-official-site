@@ -100,3 +100,25 @@ html{scroll-padding-top:calc(var(--trial-banner-height) + 12px)}
 .mobile-gallery figcaption{text-align:center;margin-top:16px;font-size:13px;font-weight:500;color:var(--muted)}
 @media(max-width:1100px){.listen-section .listen-grid{grid-template-columns:1fr;gap:32px}.listen-section .mobile-gallery{width:min(780px,100%);margin-inline:auto;gap:22px}.listen-section .listen-grid>div:first-child{max-width:620px}.listen-section p:not(.eyebrow){max-width:600px}}
 @media(max-width:600px){.listen-section{padding-block:38px}.listen-section .mobile-gallery{display:flex;flex-direction:row;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:5px 5px 20px;scrollbar-width:thin}.mobile-gallery figure{flex:0 0 min(72vw,260px);scroll-snap-align:center}.mobile-gallery .listen-image{border-radius:28px}.mobile-gallery figcaption{margin-top:12px}}
+
+/* Clear download actions with a restrained paper texture. */
+.download-platforms{gap:18px;margin-top:34px;align-items:start}
+.download-platforms .platform{padding:0;border:0;border-radius:0;background:none;min-width:0}
+.download-platforms .platform .download-button{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:flex-start;gap:14px;min-height:92px;margin:0;padding:18px;width:100%;border:1px solid #fff9;border-radius:16px;background:linear-gradient(135deg,#fcfbf5,#e7e5dc);color:#171916;text-align:left;box-shadow:0 6px 20px #0002;transition:transform .18s,border-color .18s,box-shadow .18s}
+.download-platforms .download-button::before{content:"";position:absolute;inset:0;background:url("assets/download-grain.svg") repeat;opacity:.22;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+.download-platforms .download-button img{width:36px;height:36px;flex-shrink:0;object-fit:contain;filter:brightness(0);opacity:.9}
+.download-platforms .download-button .download-label{display:flex;flex-direction:column;gap:4px;min-width:0;color:inherit}
+.download-platforms .download-label>span{font-size:12px;line-height:1.2;font-weight:500;color:#51534c}
+.download-platforms .download-label strong{font-size:20px;line-height:1.1;font-weight:700;letter-spacing:-.4px}
+.download-platforms .download-button .download-arrow{font-size:25px;line-height:1;color:#30362e;margin-left:auto}
+.download-platforms .download-button:hover:not(:disabled){transform:translateY(-2px);border-color:var(--creative-blue);box-shadow:0 8px 22px #0004}
+.download-platforms .platform>p{margin-top:13px;font-size:12px;line-height:1.6;color:var(--muted);padding-inline:3px}
+.download-platforms .platform .download-button:disabled{background:linear-gradient(135deg,#252622,#1c1d1b);border-color:#ffffff24;box-shadow:none;color:#b9bbb3;cursor:not-allowed}
+.download-platforms .download-button:disabled::before{opacity:.08;mix-blend-mode:screen}
+.download-platforms .download-button:disabled img{filter:none;opacity:.65}
+.download-platforms .download-button:disabled .download-label>span{color:#96998f}
+.download-platforms .download-button .download-soon{margin-left:auto;align-self:center;font-size:10px;font-weight:500;color:#b9bbb3;border:1px solid #ffffff20;border-radius:5px;padding:4px 5px}
+@media(max-width:1150px){.download-platforms .platform .download-button{padding:16px 13px;gap:10px}.download-platforms .download-button img{width:30px;height:30px}.download-platforms .download-label strong{font-size:18px}.download-platforms .download-button .download-soon{font-size:9px;padding:3px}}
+@media(max-width:980px){.download-platforms{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}.download-platforms .platform .download-button{padding:18px;gap:16px}.download-platforms .download-button img{width:36px;height:36px}.download-platforms .download-label strong{font-size:20px}.download-platforms .download-button .download-soon{font-size:11px;padding:5px 7px}}
+@media(max-width:520px){.download-platforms{grid-template-columns:1fr;gap:22px}.download-platforms .platform .download-button{min-height:82px;padding:16px 20px}.download-platforms .platform>p{font-size:12px;margin-top:9px}}
+@media(prefers-reduced-motion:reduce){.download-platforms .download-button{transition:none}.download-platforms .download-button:hover:not(:disabled){transform:none}}
