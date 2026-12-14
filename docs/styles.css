@@ -13,7 +13,7 @@ nav a{gap:6px}
 nav :is(a,button):hover,.close:hover{opacity:.55}
 svg:not(.sound){stroke:currentColor;fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
 .intro{text-align:center;padding:clamp(35px,3.8vw,66px) 20px 0;position:relative;z-index:1}
-h1{font-size:clamp(58px,7.3vw,116px);font-weight:600;line-height:1;letter-spacing:-.047em;word-spacing:.04em}
+h1{font-size:clamp(44px,7.3vw,116px);font-weight:600;line-height:1;letter-spacing:-.047em;word-spacing:.04em}
 h1 em{font-family:"Times New Roman",Times,serif;font-weight:400;letter-spacing:-.058em;font-size:1.08em}
 .intro p{font-size:clamp(17px,1.4vw,21px);line-height:1.48;letter-spacing:-.024em;color:#626267;margin:23px auto 29px}
 .download,.primary{display:inline-flex;align-items:center;justify-content:center;height:54px;background:#131315;border-radius:32px;color:#fff;font-size:16px;font-weight:550;letter-spacing:-.025em}
@@ -68,7 +68,7 @@ a.row:hover,.pricing:hover{color:#245ac0}
 }
 @media(max-width:540px){
   .intro{padding-top:34px}
-  h1{font-size:clamp(55px,16vw,78px);line-height:.96}
+  h1{font-size:min(13.5vw,72px);line-height:1}
   h1 em{display:block}
   .intro p{font-size:16px;max-width:330px;margin:22px auto 24px;text-wrap:balance}
   .intro br{display:none}
