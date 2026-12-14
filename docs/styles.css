@@ -36,6 +36,17 @@ figure:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-
 .devices img{width:100%;height:auto;display:block}
 .phone{position:absolute;right:0;bottom:-3.3%;width:22.3%;padding:.46%;border-radius:16% / 7.6%;background:#060607;box-shadow:0 0 0 1px #151515,0 0 0 3px #8f9096,0 0 0 4px #43444b,-8px 8px 30px #0004,0 25px 38px -12px #08152a55}
 .phone img{border-radius:15% / 6.9%}
+.features{width:min(86%,1020px);margin:0 auto clamp(48px,7vw,100px)}
+.features article{display:grid;grid-template-columns:32px 35% 1fr;gap:clamp(20px,3vw,48px);align-items:start;padding:clamp(34px,4vw,60px) 0}
+.features article+article{border-top:1px solid #e6e7ea}
+.features svg{width:30px;height:30px;color:#386bdf;stroke-width:1.55}
+.features h2{padding:0;font-size:clamp(25px,2.4vw,34px);line-height:1.12;letter-spacing:-.043em;text-wrap:balance}
+.features p{margin:0;font-size:clamp(16px,1.3vw,18px);line-height:1.55;letter-spacing:-.015em;color:#57575e;text-wrap:pretty}
+@media(max-width:760px){
+  .features article{grid-template-columns:24px 1fr;gap:13px 15px;padding:31px 0}
+  .features svg{width:24px;height:24px;margin-top:2px}
+  .features p{grid-column:2}
+}
 footer{padding:24px 0 32px;border-top:1px solid #ededf0;color:#6b6b72;font-size:13px}
 footer nav{font-size:inherit;gap:24px;font-weight:400}
 [popover]{max-height:90dvh;overflow:auto;border:none;border-radius:26px;width:min(92vw,460px);color:inherit;padding:36px;background:white;box-shadow:0 24px 84px #0e14242b}
