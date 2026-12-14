@@ -1,132 +1,88 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="index,follow"><meta name="theme-color" content="#121211">
-<title>AYVO — Crée, organise et progresse en t’amusant.</title>
-<meta name="description" content="Retrouve tes projets FL Studio, réécoute tes prods sur ton téléphone et lance une partie entre amis. AYVO, imaginé par Homey pour les beatmakers.">
-<link rel="icon" href="assets/ayvo-app-icon.png?v=dark-20261105"><link rel="stylesheet" href="styles.css?v=pricing-20261213">
-<link rel="canonical" href="https://ayvobeatmaker.com/">
-<link rel="preload" as="image" href="assets/ayvo-home-covers-20261201.png">
-<link rel="apple-touch-icon" href="assets/ayvo-app-icon.png?v=dark-20261105">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Organise tes projets FL Studio, écoute tes prods et prépare tes vidéos YouTube. Retrouve AYVO sur ton ordinateur et sur ton téléphone, directement dans ton navigateur.">
+  <link rel="canonical" href="https://ayvobeatmaker.com/">
+  <title>AYVO — Tes prods, partout.</title>
+  <link rel="icon" href="assets/ayvo-app-icon.png">
+  <link rel="stylesheet" href="styles.css?v=white-1214">
+  <script defer src="app.js?v=white-1214"></script>
+  <script defer src="metrics.js?v=1"></script>
 </head>
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <a class="brand" href="./" aria-label="AYVO, accueil"><img src="assets/ayvo.png" alt="AYVO"></a>
+    <nav aria-label="Navigation principale">
+      <button popovertarget="tarifs">Tarifs</button>
+      <a href="mailto:contact@ayvobeatmaker.com">Contact <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+      <a class="login" href="./app/">Se connecter</a>
+      <a class="signup" href="./app/?inscription=1">Créer un compte</a>
+    </nav>
+  </header>
 
-<header class="site-header">
-  <a class="brand" href="#top" aria-label="AYVO, accueil"><img src="assets/ayvo-wordmark.png" width="112" height="43" alt="AYVO"></a>
-  <nav class="main-nav" aria-label="Navigation principale"><a href="#creatif">Créatif</a><a href="#jeu">Jeu</a><a href="#telecharger">Télécharger <span aria-hidden="true">↗</span></a></nav>
-
-</header>
-<aside class="launch-banner" id="offre" aria-label="Abonnement AYVO">
-  <div class="launch-banner-inner">
-    <span class="launch-banner-label">19,99 € / MOIS</span>
-    <p><strong>−17 % avec l’annuel</strong><span>199,99 € par an, soit 16,67 € par mois</span></p>
-    <a href="#telecharger">Découvrir AYVO</a>
-  </div>
-</aside>
-<main id="contenu">
-<section class="creative section wrap compact-creative" id="creatif">
-  <div class="simple-intro" id="top">
-    <h1>Il est temps de passer<br>au niveau supérieur.</h1>
-    <p class="intro-aside">Et non, pas besoin d’un nouveau plugin.</p>
-    <p class="intro-description">Moins de temps perdu, plus de temps pour créer. Ayvo t’aide à mieux t’organiser, à fluidifier ton quotidien et à progresser en tant que beatmaker ou artiste, pour te concentrer sur ce qui compte vraiment : faire du son et prendre du plaisir à en faire.</p>
-  </div>
-  <div class="product-explorer">
-    <div class="explorer-tabs" role="tablist" aria-label="Découvrir l’espace créatif">
-      <button role="tab" id="tab-home" aria-selected="true" aria-controls="creative-panel" data-view="home">L’accueil</button>
-      <button role="tab" id="tab-projects" aria-selected="false" tabindex="-1" aria-controls="creative-panel" data-view="projects">Tous les projets</button>
-      <button role="tab" id="tab-project" aria-selected="false" tabindex="-1" aria-controls="creative-panel" data-view="project">Le projet</button>
-      <button role="tab" id="tab-library" aria-selected="false" aria-controls="creative-panel" tabindex="-1" data-view="library">La bibliothèque</button>
-      <button role="tab" id="tab-studio" aria-selected="false" tabindex="-1" aria-controls="creative-panel" data-view="studio">Le Studio</button>
-    </div>
-    <div class="explorer-content" id="creative-panel" role="tabpanel" aria-labelledby="tab-home">
-      <div class="comparison" style="--before:10%"><div class="creative-visual"><button class="screenshot-button" data-zoom="assets/ayvo-home-covers-20261201.png" aria-label="Agrandir la capture de l’accueil"><img id="creative-image" src="assets/ayvo-home-covers-20261201.png" width="1565" height="1005" loading="lazy" alt="Accueil AYVO avec les projets récents et leurs previews audio"><span class="expand-icon" aria-hidden="true">↗</span></button><div class="project-tour" hidden><div class="project-tour-toolbar"><span>Fais défiler pour découvrir le projet</span><button type="button" data-project-expand>Agrandir ↗</button></div><div class="project-scroll" tabindex="0" role="region" aria-label="Aperçu défilable du projet Infinity Dopamine"><div class="project-capture-top"><img src="assets/ayvo-infinity-project-demo.png" width="2838" height="1448" alt="Infinity Dopamine : projet terminé, fichier FL Studio, export final et Loop" loading="lazy"></div><img src="assets/ayvo-infinity-objectives.png" width="2808" height="992" alt="Objectifs validés : structure, drums et mélodies ; création du pack projet" loading="lazy"><section class="project-demo-sessions" aria-label="Sessions de création du projet"><header><h3>Sessions</h3><span>Total <strong>01:55:00</strong></span></header><article><div><strong>Session FL Studio</strong><span class="session-finished">Terminée</span><p><time datetime="2026-11-29T15:00:00+01:00">29 nov. 2026 · 15:00</time> – 15:50</p></div><b>00:50:00</b></article><article><div><strong>Session FL Studio</strong><span class="session-finished">Terminée</span><p><time datetime="2026-11-27T22:30:00+01:00">27 nov. 2026 · 22:30</time> – 23:35</p></div><b>01:05:00</b></article></section></div></div></div>
-        <div class="comparison-before" aria-hidden="true" hidden></div>
-        <span class="comparison-label before-label" hidden>Avant</span><span class="comparison-label after-label" hidden>Avec AYVO</span>
-        <button type="button" class="comparison-handle" hidden role="slider" aria-label="Comparer avant et avec AYVO" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10" aria-valuetext="10 % avant, 90 % avec AYVO"><span aria-hidden="true">‹ ›</span></button>
+  <main>
+    <section class="intro">
+      <h1>Tes prods, <em>partout.</em></h1>
+      <p>Organise tes projets FL Studio sur ton ordi. <br>Réécoute-les sur ton téléphone, même avant l’export.</p>
+      <div class="download">
+        <a id="direct" data-download-event="download_mac" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-macOS-arm64.pkg"><img src="assets/platform-icons/apple.svg" alt=""><span>Télécharger pour Mac</span></a>
+        <button popovertarget="plateformes" aria-label="Autres plateformes" title="Autres plateformes"><svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 6 4.5 4.5L12.5 6"/></svg></button>
       </div>
-      <div class="explorer-copy"><span class="small-number" id="creative-number">01 / 05</span><h3 id="creative-title">Encore une<br>« Prod 172 » ?</h3><p id="creative-description">Plus besoin de fouiller ton disque dur : tes projets en cours t’attendent à l’accueil. Réécoute-les sans ouvrir FL Studio, visualise ta progression et repère la prochaine étape. Moins de recherche, plus de création.</p><ul id="creative-points"><li>Projets récents et previews à portée de main</li><li>Un nouveau projet en un clic</li><li>Ta série de jours pour garder le rythme</li></ul><span class="capture-note">Aperçus de l’interface</span></div>
-    </div>
-  </div>
-  <p class="creative-footnote">Pour l’instant, AYVO est compatible uniquement avec FL Studio. La compatibilité avec Ableton Live et Logic Pro est en préparation.</p>
-</section>
-
-<section class="listen-section" id="studio-poche">
-  <div class="wrap listen-grid"><div><h2>Ton studio tient désormais<br><em>dans ta poche.</em></h2><p>Retrouve ton univers musical directement sur ton téléphone. Réécoute tes prods, même celles en cours, consulte tes projets, suis ta progression, note tes idées et crée tes type beats où que tu sois. Tout est synchronisé avec ton PC, sans même avoir à l’allumer.</p></div><div class="listen-visual mobile-gallery" aria-label="Aperçus de l’application mobile"><figure><button type="button" class="listen-image" data-zoom="assets/ayvo-mobile-home-demo-20261201.png" aria-label="Agrandir l’écran mobile Accueil"><img src="assets/ayvo-mobile-home-demo-20261201.png" loading="lazy" width="850" height="1850" alt="Accueil AYVO sur iPhone avec Éclipse, Horizon et Minuit"></button><figcaption>Accueil</figcaption></figure><figure><button type="button" class="listen-image" data-zoom="assets/ayvo-mobile-library-demo-20261201.png" aria-label="Agrandir l’écran mobile Bibliothèque"><img src="assets/ayvo-mobile-library-demo-20261201.png" loading="lazy" width="850" height="1850" alt="Bibliothèque AYVO sur iPhone avec les packs et les nouveaux morceaux"></button><figcaption>Bibliothèque</figcaption></figure><figure><button type="button" class="listen-image" data-zoom="assets/ayvo-mobile-studio-demo-20261201.png" aria-label="Agrandir l’écran mobile Studio"><img src="assets/ayvo-mobile-studio-demo-20261201.png" loading="lazy" width="850" height="1850" alt="Studio AYVO sur iPhone avec la cover du projet Éclipse"></button><figcaption>Studio</figcaption></figure></div></div>
-</section>
-
-<section class="game section compact-game" id="jeu">
-  <div class="wrap">
-    <h2>Progresser <em>en s’amusant.</em></h2>
-    <div class="play-options">
-      <article class="play-option">
-        <button class="screenshot-button" data-zoom="assets/ayvo-adventure-20261130.png" aria-label="Agrandir l’écran Aventure"><img src="assets/ayvo-adventure-20261130.png" width="1280" height="720" loading="lazy" alt="L’écran Aventure dans AYVO, annoncé bientôt disponible"><span class="expand-icon" aria-hidden="true">↗</span></button>
-        <div class="play-option-copy"><span class="play-label">AVENTURE SOLO <span class="coming-tag">Arrive prochainement</span></span><h3>Ta carrière solo de beatmaker.</h3><p>Des défis de composition, des contraintes à tester et un parcours pour avancer, même les jours sans inspi.</p></div>
-      </article>
-      <article class="play-option">
-        <button class="screenshot-button" data-zoom="assets/ayvo-lobby-20261130.jpg" aria-label="Agrandir le salon multijoueur"><img src="assets/ayvo-lobby-20261130.jpg" width="1565" height="1005" loading="lazy" alt="Le salon AYVO pour jouer entre amis beatmakers"><span class="expand-icon" aria-hidden="true">↗</span></button>
-        <div class="play-option-copy"><span class="play-label">MULTIJOUEUR · SUR ORDINATEUR</span><h3>Joue avec tes potes beatmakers.</h3><p>Retrouvez-vous en groupe ou en partie privée avec un code, et affrontez-vous sur différents modes de jeu.</p>
+    </section>
+    <figure>
+      <svg class="sound" viewBox="0 0 1500 610" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="tint" x1="0" x2="1" y1="0" y2="0">
+            <stop stop-color="#348dfa"/><stop offset=".23" stop-color="#5168ef"/>
+            <stop offset=".62" stop-color="#a1b5ff"/><stop offset="1" stop-color="#387af9"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#tint)" stroke-width="1"></g>
+      </svg>
+      <div class="devices">
+        <div class="mac">
+          <div class="toolbar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img width="1565" height="1005" src="assets/ayvo-home-covers-20261201.png" alt="AYVO sur ordinateur, avec les aperçus audio et la progression des projets Éclipse, Horizon et Minuit." fetchpriority="high">
         </div>
-      </article>
-    </div>
-    <p class="game-rewards">Compose, réalise des quêtes et gagne de l’XP pour débloquer des vêtements pour ton personnage.</p>
-  </div>
-</section>
+        <div class="phone">
+          <img width="850" height="1850" src="assets/ayvo-mobile-home-demo-20261201.png" alt="Les mêmes prods sur téléphone.">
+        </div>
+      </div>
+    </figure>
+  </main>
 
-<section class="faq wrap">
-  <div><p class="eyebrow">AVANT DE TE LANCER</p><h2>Tu te demandes<br>peut-être…</h2></div><div class="faq-list">
-  <details><summary>AYVO remplace mon logiciel de musique ? <span aria-hidden="true">+</span></summary><p>Non. Tu composes dans FL Studio. AYVO ouvre et organise tes projets, rassemble leurs audios, suit tes sessions et te permet de retrouver ta musique sur tes autres appareils. Ableton Live et Logic Pro sont prévus plus tard.</p></details>
-  <details><summary>Qu’est-ce qui reste sur mon ordinateur ? <span aria-hidden="true">+</span></summary><p>Tes projets, leurs previews et leurs exports sont automatiquement rangés dans un dossier local sur ton ordinateur. Tout reste au même endroit, bien organisé.</p></details>
-  <details><summary>Qu’est-ce que je retrouve sur téléphone ? <span aria-hidden="true">+</span></summary><p>Tes projets, tes idées, tes previews, tes exports, la bibliothèque et tes quêtes de projet. AYVO League et l’ouverture de FL Studio sont réservés à l’ordinateur.</p></details>
-  </div>
-</section>
+  <footer>
+    <span>© 2026 AYVO</span>
+    <nav aria-label="Liens utiles">
+      <button class="mobile-prices" popovertarget="tarifs">Tarifs</button>
+      <button popovertarget="plateformes">Téléchargements</button>
+      <a href="https://ayvobeatmaker.com/support.html">Aide</a>
+      <a href="https://ayvobeatmaker.com/privacy.html">Confidentialité</a>
+    </nav>
+  </footer>
 
-
-
-<section class="wrap" aria-labelledby="launch-feedback-title">
-  <div class="launch-feedback">
-    <h3 id="launch-feedback-title">Tu progresses, AYVO aussi.</h3>
-    <p>AYVO vient de se lancer et évolue constamment pour améliorer ton environnement et ton workflow. Un retour positif, une idée ou un point à améliorer ? Écris-nous à <a href="mailto:contact@ayvobeatmaker.com?subject=Proposition%20AYVO" data-contact-choice>contact@ayvobeatmaker.com</a>. Tes retours nous aident à construire la suite.</p>
-  </div>
-</section>
-
-<section class="download section wrap" id="telecharger">
-  <div class="section-top"><p class="eyebrow">ON ESSAIE ?</p><span class="section-note">Ordinateur + téléphone. Un même compte.</span></div>
-  <h2>Maintenant, tu connais AYVO.<br><em>Plus qu’un clic pour changer ton quotidien de beatmaker.</em></h2>
-  <div class="subscription-prices" role="group" aria-label="Tarifs AYVO">
-    <div>
-      <p>Mensuel</p>
-      <strong>19,99 € <small>/ mois</small></strong>
-    </div>
-    <div>
-      <p>Annuel <span>−17 %</span></p>
-      <strong>199,99 € <small>/ an</small></strong>
-      <p class="annual-detail">Soit 16,67 € par mois <b>39,89 € économisés par an</b></p>
-    </div>
-  </div>
-  <p class="download-intro">Sans essai gratuit. Renouvellement automatique, annulation à tout moment.</p>
-  <div class="platform-grid download-platforms">
-    <div class="platform"><a class="download-button" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-macOS-arm64.pkg" data-download-event="download_mac" aria-label="Télécharger pour Mac" aria-describedby="download-mac-note"><img src="assets/platform-icons/apple.svg" alt="" width="36" height="36"><span class="download-label"><span>Télécharger pour</span><strong>Mac</strong></span><span class="download-arrow" aria-hidden="true">↓</span></a><p id="download-mac-note">Apple Silicon · Mises à jour automatiques</p></div>
-    <div class="platform"><a class="download-button" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-Windows-Setup-x64.exe" data-download-event="download_windows" aria-label="Télécharger pour Windows" aria-describedby="download-windows-note"><img src="assets/platform-icons/windows.svg" alt="" width="36" height="36"><span class="download-label"><span>Télécharger pour</span><strong>Windows</strong></span><span class="download-arrow" aria-hidden="true">↓</span></a><p id="download-windows-note">64 bits · Mises à jour automatiques</p></div>
-    <div class="platform"><a class="download-button" href="https://testflight.apple.com/join/Akj7WDgj" data-download-event="download_ios" aria-label="Télécharger pour iPhone" aria-describedby="download-iphone-note" target="_blank" rel="noopener noreferrer"><img src="assets/platform-icons/app-store.svg" alt="" width="36" height="36"><span class="download-label"><span>Télécharger pour</span><strong>iPhone</strong></span><span class="download-arrow" aria-hidden="true">↓</span></a><p id="download-iphone-note">Bientôt disponible sur l’App Store.<br>En attendant, télécharge AYVO via TestFlight, le lien officiel d’Apple.</p></div>
-    <div class="platform"><button class="download-button" type="button" disabled aria-label="Télécharger pour Android — bientôt disponible" aria-describedby="download-android-note"><img src="assets/platform-icons/google-play.svg" alt="" width="36" height="36"><span class="download-label"><span>Télécharger pour</span><strong>Android</strong></span><span class="download-soon">Bientôt</span></button><p id="download-android-note">AYVO bientôt disponible sur le Play Store.</p></div>
-  </div><p class="download-note">Les liens Mac et Windows téléchargent la dernière version disponible. Sur iPhone, l’accès se fait pour l’instant via TestFlight.</p>
-
-</section>
-</main>
-<footer class="wrap"><a class="footer-brand" href="#top" aria-label="Retour en haut"><img src="assets/ayvo-wordmark.png" width="210" height="81" alt="AYVO"></a><div class="footer-bottom"><span>© <span id="year">2026</span> AYVO</span><span>Crée, organise et progresse en t’amusant.</span><a href="mailto:contact@ayvobeatmaker.com?subject=Proposition%20AYVO" data-contact-choice>Nous contacter ↗</a></div><nav class="legal-links" aria-label="Informations légales"><a href="privacy.html">Confidentialité</a><a href="support.html">Assistance</a><a href="account-deletion.html">Supprimer mon compte</a></nav></footer>
-<dialog class="lightbox" aria-label="Capture de l’application agrandie"><button class="lightbox-close" aria-label="Fermer l’aperçu">Fermer <span aria-hidden="true">×</span></button><img alt="Capture AYVO agrandie"><div class="lightbox-project" tabindex="0" role="region" aria-label="Page du projet Infinity Dopamine à faire défiler" hidden><div class="project-capture-top"><img src="assets/ayvo-infinity-project-demo.png" width="2838" height="1448" alt="Infinity Dopamine : projet terminé, fichier FL Studio, export final et Loop" loading="lazy"></div><img src="assets/ayvo-infinity-objectives.png" width="2808" height="992" alt="Objectifs validés : structure, drums et mélodies ; création du pack projet" loading="lazy"><section class="project-demo-sessions" aria-label="Sessions de création du projet"><header><h3>Sessions</h3><span>Total <strong>01:55:00</strong></span></header><article><div><strong>Session FL Studio</strong><span class="session-finished">Terminée</span><p><time datetime="2026-11-29T15:00:00+01:00">29 nov. 2026 · 15:00</time> – 15:50</p></div><b>00:50:00</b></article><article><div><strong>Session FL Studio</strong><span class="session-finished">Terminée</span><p><time datetime="2026-11-27T22:30:00+01:00">27 nov. 2026 · 22:30</time> – 23:35</p></div><b>01:05:00</b></article></section></div></dialog>
-<dialog class="contact-dialog" aria-labelledby="contact-dialog-title">
-  <h2 id="contact-dialog-title">On t’écoute.</h2>
-  <p>Choisis où écrire ton message.</p>
-  <div class="contact-options">
-    <a href="mailto:contact@ayvobeatmaker.com?subject=Proposition%20AYVO"><strong>Application mail</strong><span>Dans ton application habituelle</span></a>
-    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=contact%40ayvobeatmaker.com&amp;su=Proposition%20AYVO" target="_blank" rel="noopener noreferrer"><strong>Gmail</strong><span>Ouvrir un nouveau message dans Gmail</span></a>
-  </div>
-  <p class="contact-subject">Objet : Proposition AYVO</p>
-  <button type="button" class="contact-close">Fermer</button>
-</dialog>
-<script src="app.js?v=home-covers-20261201"></script>
-<script src="metrics.js?v=1" defer></script>
-</body></html>
+  <section popover role="dialog" id="tarifs" aria-labelledby="titre-offre">
+    <button class="close" popovertarget="tarifs" popovertargetaction="hide" aria-label="Fermer">×</button>
+    <h2 id="titre-offre">Tarifs</h2>
+    <p>Un seul compte pour ton ordi et ton téléphone.</p>
+    <div class="row"><span>Mensuel</span><strong>19,99 € <small>/ mois</small></strong></div>
+    <div class="row"><span>Annuel <b>−17 %</b></span><strong>199,99 € <small>/ an</small></strong></div>
+    <p class="saving">Soit 16,67 € par mois et <strong>39,89 € économisés par an.</strong></p>
+    <button class="primary" data-swap="plateformes">Télécharger AYVO</button>
+    <p class="terms">Sans essai gratuit. Renouvellement automatique.<br>Annulation à tout moment.</p>
+  </section>
+  <section popover role="dialog" id="plateformes" aria-labelledby="titre-app">
+    <button class="close" popovertarget="plateformes" popovertargetaction="hide" aria-label="Fermer">×</button>
+    <h2 id="titre-app">Télécharger AYVO</h2>
+    <p>Choisis ton appareil.</p>
+    <a class="row" data-platform="Mac" data-download-event="download_mac" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-macOS-arm64.pkg"><img src="assets/platform-icons/apple.svg" alt="">Mac <small>Apple Silicon</small></a>
+    <a class="row" data-platform="Windows" data-download-event="download_windows" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-Windows-Setup-x64.exe"><img src="assets/platform-icons/windows.svg" alt="">Windows <small>64 bits</small></a>
+    <a class="row" data-platform="iPhone" data-download-event="download_ios" href="https://testflight.apple.com/join/Akj7WDgj"><img src="assets/platform-icons/app-store.svg" alt="">iPhone <small>Via TestFlight</small></a>
+    <div class="row soon"><img src="assets/platform-icons/google-play.svg" alt="">Android <small>Bientôt disponible</small></div>
+    <button class="pricing" data-swap="tarifs">Voir les tarifs</button>
+  </section>
+</body>
+</html>
