@@ -14,7 +14,7 @@
   }
   let viewed = false;
   function view() { if (!viewed && document.visibilityState === 'visible') { viewed = true; send('page_view'); document.removeEventListener('visibilitychange', view); } }
-  document.addEventListener('visibilitychange', view); view();
+  if(!location.pathname.startsWith('/app/')){document.addEventListener('visibilitychange', view); view();}
   const lastClick = new Map();
   document.addEventListener('click', event => {
     const link = event.target?.closest?.('a[data-download-event]');

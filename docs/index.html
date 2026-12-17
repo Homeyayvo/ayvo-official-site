@@ -12,8 +12,9 @@
   <title>AYVO — Ton workflow réinventé.</title>
   <link rel="icon" href="assets/ayvo-app-icon.png">
   <link rel="stylesheet" href="styles.css?v=system-feedback-1214">
-  <script defer src="app.js?v=white-1214"></script>
+  <script defer src="app.js?v=setup1217"></script>
   <script defer src="metrics.js?v=1"></script>
+  <link rel="stylesheet" href="/site.css"><script defer src="/site.js"></script>
 </head>
 <body>
   <header>
@@ -21,22 +22,15 @@
     <nav aria-label="Navigation principale">
       <button popovertarget="tarifs">Tarifs</button>
       <a href="mailto:contact@ayvobeatmaker.com">Contact <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
-      <template id="phone-account">
-      <a class="login" href="./app/">Se connecter</a>
-      <a class="signup" href="./app/?inscription=1">Créer un compte</a>
-      </template>
-      <script src="assets/phone-access.js?v=1"></script>
+      <a class="signup" href="/app/">Se connecter</a>
     </nav>
   </header>
 
   <main>
     <section class="intro">
       <h1>Ton workflow <em>réinventé.</em></h1>
-      <p>Plus de temps pour composer, moins de projets inachevés et des publications sans effort. <br>Fais de ta musique ta seule priorité.</p>
-      <div class="download">
-        <a id="direct" data-download-event="download_mac" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-macOS-arm64.pkg"><img src="assets/platform-icons/apple.svg" alt=""><span>Télécharger pour Mac</span></a>
-        <button popovertarget="plateformes" aria-label="Autres plateformes" title="Autres plateformes"><svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 6 4.5 4.5L12.5 6"/></svg></button>
-      </div>
+      <p>On va régler AYVO à ta façon pour t’aider à être plus productif et à faire de ta passion ton métier.</p>
+      <a class="primary start" href="/commencer/"><span>C’est parti</span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
     </section>
     <figure>
       <svg class="sound" viewBox="0 0 1500 610" preserveAspectRatio="none" aria-hidden="true">
@@ -107,7 +101,7 @@
     <span>© 2026 AYVO</span>
     <nav aria-label="Liens utiles">
       <button class="mobile-prices" popovertarget="tarifs">Tarifs</button>
-      <button popovertarget="plateformes">Téléchargements</button>
+      <a href="/commencer/" class="start"><span>C’est parti</span></a>
       <a href="https://ayvobeatmaker.com/support.html">Aide</a>
       <a href="https://ayvobeatmaker.com/privacy.html">Confidentialité</a>
     </nav>
@@ -120,18 +114,8 @@
     <div class="row"><span>Mensuel</span><strong>22,99 € <small>/ mois</small></strong></div>
     <div class="row"><span>Annuel <b>−28 %</b></span><strong>199,99 € <small>/ an</small></strong></div>
     <p class="saving">Soit 16,67 € par mois et <strong>75,89 € économisés par an.</strong></p>
-    <button class="primary" data-swap="plateformes">Télécharger AYVO</button>
+    <a class="primary start" href="/commencer/"><span>C’est parti</span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
     <p class="terms">Sans essai gratuit. Renouvellement automatique.<br>Annulation à tout moment.</p>
-  </section>
-  <section popover role="dialog" id="plateformes" aria-labelledby="titre-app">
-    <button class="close" popovertarget="plateformes" popovertargetaction="hide" aria-label="Fermer">×</button>
-    <h2 id="titre-app">Télécharger AYVO</h2>
-    <p>Choisis ton appareil.</p>
-    <a class="row" data-platform="Mac" data-download-event="download_mac" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/latest/download/AYVO-macOS-arm64.pkg"><img src="assets/platform-icons/apple.svg" alt="">Mac <small>Apple Silicon</small></a>
-    <a class="row" data-platform="Windows" data-download-event="download_windows" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/download/v1.0.95-windows-test/AYVO-1.0.95-Windows-Setup-x64.exe"><img src="assets/platform-icons/windows.svg" alt="">Windows <small>64 bits</small></a>
-    <a class="row" data-platform="iPhone" data-download-event="download_ios" href="https://testflight.apple.com/join/Akj7WDgj"><img src="assets/platform-icons/app-store.svg" alt="">iPhone <small style="text-align:right;line-height:1.35">Téléchargement direct<span style="display:block;font-size:.85em;opacity:.7">Bientôt sur l’App Store</span></small></a>
-    <a class="row" data-platform="Android" data-download-event="download_android" href="https://github.com/Homeyayvo/ayvo-ambassadors/releases/download/android-test-1.0.3-15/ayvo-android-v15.apk"><img src="assets/platform-icons/google-play.svg" alt="">Android <small style="text-align:right;line-height:1.35">Téléchargement direct<span style="display:block;font-size:.85em;opacity:.7">Bientôt sur le Play Store</span></small></a>
-    <button class="pricing" data-swap="tarifs">Voir les tarifs</button>
   </section>
 </body>
 </html>

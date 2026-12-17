@@ -1,0 +1,33 @@
+.desktop-install,.install-banner{--bg:#fff;--fg:#111113;--sub:#626267;--line:#e6e7ea;--hover:#f4f4f6;--icon:brightness(0);background:var(--bg);color:var(--fg);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;-webkit-font-smoothing:antialiased}
+@media(prefers-color-scheme:dark){
+  .desktop-install{--bg:#0c0c0e;--fg:#f6f6f8;--sub:#b1b1ba;--line:#303037;--hover:#1b1b1f;--icon:brightness(0) invert(1)}
+}
+.desktop-install{height:100%;overflow:auto;display:flex;flex-direction:column}
+.desktop-install header{width:min(88%,1216px);display:flex;align-items:center;justify-content:space-between;margin:24px auto}
+.desktop-install img{display:block;filter:var(--icon)}
+.desktop-install button,.install-banner button{font:inherit;letter-spacing:inherit;background:none;border:none;color:var(--sub);cursor:pointer;padding:8px;font-size:14px}
+.desktop-install button:hover{color:var(--fg)}
+.desktop-install section{width:100%;box-sizing:border-box;margin:auto;padding:30px 18px 12vh;text-align:center}
+.desktop-install h1{font-size:clamp(44px,6.6vw,96px);font-weight:600;letter-spacing:-.055em;line-height:1.04;margin:0;text-wrap:balance}
+.desktop-install em{font:italic 400 1.07em/1 "Times New Roman",serif}
+.desktop-install p{font-size:clamp(16px,1.42vw,21px);line-height:1.5;color:var(--sub);margin:22px auto 36px;text-wrap:balance}
+.desktop-install section div{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.desktop-install section a{display:flex;align-items:center;gap:16px;padding:18px 20px;width:min(100%,326px);box-sizing:border-box;border:1px solid var(--line);border-radius:20px;text-align:left;color:inherit;text-decoration:none;font-weight:600;transition:background .18s}
+.desktop-install section a:hover{background:var(--hover)}
+.desktop-install section a:active{transform:scale(.98)}
+.desktop-install small{display:block;color:var(--sub);font-size:13px;font-weight:400;margin-top:1px}
+.desktop-install svg{margin-left:auto}
+.install-banner[data-dark=true]{--bg:#151517;--fg:#f6f6f8;--sub:#b1b1ba;--line:#303037}
+.install-banner{display:flex;flex-shrink:0;align-items:center;gap:9px;padding:calc(env(safe-area-inset-top) + 7px) 6px 7px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.install-banner img{border-radius:9px}
+.install-banner a{margin-left:auto;color:var(--bg);background:var(--fg);text-decoration:none;padding:9px 14px;border-radius:22px;font-size:13px;font-weight:600}
+.install-banner button{font-size:22px;width:40px;height:42px;padding:0}
+@media(max-width:360px){.install-banner{gap:5px;font-size:13px;padding-left:9px}.install-banner a{padding:9px 10px}}
+.setup-save section{max-width:570px}
+.setup-save h1{font-size:clamp(38px,6.6vw,65px)}
+.setup-save label{display:block;color:var(--sub);font-size:14px}
+.setup-save input,.setup-save .store{box-sizing:border-box;display:block;margin:10px auto 16px;max-width:345px;width:98%;border-radius:24px;font:inherit;font-size:16px;padding:14px;text-align:center;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.setup-save .store{background:var(--fg);color:var(--bg);font-weight:550;margin-bottom:6px}
+.setup-save .store:disabled{opacity:.6}
+.setup-save p{overflow-wrap:anywhere}
+.setup-save p[role=alert]{font-size:15px;margin:12px auto}

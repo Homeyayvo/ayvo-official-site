@@ -1,0 +1,12 @@
+.primary.start{gap:16px;min-width:212px}
+.start svg{transition:transform .18s ease-out}
+.start:hover svg{transform:translateX(4px)}
+.primary.start:active{transform:scale(.97)}
+.intro p{max-width:510px;text-wrap:balance}
+@media(max-width:540px){
+  .intro p{max-width:325px}
+  .primary.start{min-width:min(238px,100%)}
+}
+@media(prefers-reduced-motion:reduce){
+  .start svg{transition:none}
+}
