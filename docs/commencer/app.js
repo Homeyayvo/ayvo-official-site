@@ -275,7 +275,7 @@ screen.onchange=async e=>{
 function modal(reset){
 
   $('dialog article').innerHTML=reset?`<h2 id="modal-title">Recommencer ?</h2><p>Ton brouillon et la template ajoutée ici seront effacés.</p>${button('clear','Recommencer','primary')}${button('close','Annuler')}`:
-    `<h2 id="modal-title">Conditions d’utilisation</h2><p>Utilise uniquement des contenus que tu es autorisé à partager. La création du compte ne déclenche aucun paiement.</p><p>L’abonnement est de 22,99 € par mois ou 199,99 € par an. Il se renouvelle automatiquement, sans essai gratuit. Tu peux l’annuler à tout moment depuis ton compte.</p><p>L’accès à vie coûte 249 € en une seule fois, sans renouvellement, dans la limite de 50 places.</p><p><a href="/privacy.html" target="_blank" rel="noopener">Politique de confidentialité</a></p>${button('close','Fermer','primary')}`;
+    `<h2 id="modal-title">Conditions d’utilisation</h2><p>Utilise uniquement des contenus que tu es autorisé à partager. La création du compte ne déclenche aucun paiement.</p><p>L’abonnement est de 22,99 € par mois ou 182 € par an. Il se renouvelle automatiquement, sans essai gratuit. Tu peux l’annuler à tout moment depuis ton compte.</p><p>L’accès à vie coûte 249 € en une seule fois, sans renouvellement, dans la limite de 50 places.</p><p><a href="/privacy.html" target="_blank" rel="noopener">Politique de confidentialité</a></p>${button('close','Fermer','primary')}`;
   dialog.showModal();
 }
 function multi(ids,focus){
